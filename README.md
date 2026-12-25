@@ -154,4 +154,4 @@ diff /tmp/cmp/orig.txt /tmp/cmp/src.txt       # only the plot folder path differ
 
 MIT, see [LICENSE](LICENSE).
 
-Part of my portfolio: https://ilyaeis.github.io/
+My site: https://ilyaeis.github.io/
